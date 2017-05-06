@@ -17,3 +17,8 @@
 |HASH	|	hash table                    |
 |ZSET	|	Ordered Set                   |
 
+
+### Commands available to String
+* GET
+* SET
+* DEL
