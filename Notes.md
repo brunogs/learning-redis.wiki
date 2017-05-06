@@ -1,0 +1,3 @@
+# Random Notes
+
+> Redis is a very fast non-relational database that stores a mapping of keys to five different types of values. Redis supports in-memory persistent storage on disk, replication to scale read performance, and client-side sharding[1] to scale write performance
