@@ -235,3 +235,14 @@ True
 >>> 
 
 ```
+
+### Expiration commands
+|Command  | Description                                                                      |
+|---------|:--------------------------------------------------------------------------------:|
+|PERSIST  | Removes the expiration from a key                                                |
+|TTL	  | Returns the amount of time remaining before a key will expire                    |
+|EXPIRE   | Sets the key to expire in the given number of seconds                            |
+|EXPIREAT | Sets the expiration time as the given Unix timestamp                             |
+|PTTL     | Returns the number of milliseconds before the key will expire                    |
+|PEXPIRE  | Sets the key to expire in the given number of milliseconds                       |
+|PEXPIREAT| Sets the expiration time to be the given Unix timestamp specified in milliseconds| 
