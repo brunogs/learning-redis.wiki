@@ -246,3 +246,8 @@ True
 |PTTL     | Returns the number of milliseconds before the key will expire                    |
 |PEXPIRE  | Sets the key to expire in the given number of milliseconds                       |
 |PEXPIREAT| Sets the expiration time to be the given Unix timestamp specified in milliseconds| 
+
+
+## Pipeline
+
+> By passing True to the pipeline() method (or omitting it), we’re telling our client to wrap the sequence of commands that we’ll call with a MULTI/EXEC pair. If instead of passing True we were to pass False, we’d get an object that prepared and collected commands to execute similar to the transactional pipeline, only it wouldn’t be wrapped with MULTI/EXEC. For situations where we want to send more than one command to Redis, the result of one command doesn’t affect the input to another, and we don’t need them all to execute transactionally, passing False to the pipeline() method can further improve overall Redis performance. Let’s look at an example.
